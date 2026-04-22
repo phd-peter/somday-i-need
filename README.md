@@ -1,6 +1,17 @@
 # somday-i-need
 Someday, i need these repositories.
+## 2026-04 VERSION
 
+| Store Name | Original Source (Parent) | Summary |
+| :--- | :--- | :--- |
+| `diagram-design` | https://github.com/cathrynlavery/diagram-design | Thirteen editorial diagram types for Claude Code. Self-contained HTML + SVG. |
+| `gbrain` | https://github.com/garrytan/gbrain | Garry's Opinionated OpenClaw/Hermes Agent Brain |
+| `paperclip` | https://github.com/paperclipai/paperclip | Open-source orchestration for zero-human companies |
+| `minutes` | https://github.com/silverstein/minutes | Open-source, privacy-first conversation memory layer. |
+| `oh-my-codex` | https://github.com/Yeachan-Heo/oh-my-codex | OmX - Oh My codeX: Add hooks, agent teams, HUDs, and more. |
+
+
+## OLD VERSION (LOW POSSIBILITIES)
 | Store Name | Original Source (Parent) | Summary |
 | :--- | :--- | :--- |
 | `awesome-n8n-templates` | https://github.com/enescingoz/awesome-n8n-templates | Supercharge your workflow automation with this curated collection of n8n templates! Instantly connect your favorite apps-like Gmail, Telegram, Google Drive, Slack, and more-with ready-to-use, AI-powered automations. Save time, boost productivity, and unlock the true potential of n8n in just a few clicks. |
